@@ -1,2 +1,2 @@
-# Rahimulla
+# Rahimullah
 Just for learning 
